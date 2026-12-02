@@ -1,254 +1,34 @@
-<h1 align="center">  
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Alice&size=40&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Welcome!+I'm+Manish+Jangid" alt="Typing SVG">
-</h1>    
-  
-<h2 align="center" style="color: #FF4500;">Java Developer | Frontend Enthusiast | Lifelong Learner</h2>
+# Manish Jangid
 
-<p align="center" style="max-width: 800px; margin: 0 auto; font-size: 1.2em; line-height: 1.6; text-align: justify; padding: 20px; border-radius: 10px; background: rgba(255, 69, 0, 0.1);">
-  I am a passionate Java developer with a solid foundation in Core Java and a growing interest in frontend technologies. My mission is to create seamless and engaging user experiences through innovative solutions and technical excellence.
-</p>
-  
-<br>
-  
+B.Tech Computer Science and Engineering, MRIIRS Faridabad · Class of 2027  
+Open to graduate software engineering roles in Java backend and full-stack development.
 
+## Featured project
 
+### [Box Eye — cargo counting and analytics](https://github.com/manishjangid2005/Box_Eye_Project)
 
+Box Eye explores a practical warehouse question: how many boxes have been loaded, and how does that count change over time? The repository includes a Python camera tracker, a Spring Boot API for recording detections, and a MySQL-backed dashboard with weekly and monthly summaries.
 
+[Detection API](https://github.com/manishjangid2005/Box_Eye_Project/blob/master/User_Management_App/src/main/java/com/becoder/user_management_app/RestController/DetectionApiController.java) · [Analytics queries](https://github.com/manishjangid2005/Box_Eye_Project/blob/master/User_Management_App/src/main/java/com/becoder/user_management_app/Repository/DetectionRepository.java) · [Camera tracker](https://github.com/manishjangid2005/Box_Eye_Project/blob/master/VisionBoxz_ML/main.py)
 
+## Java problem solving
 
+[DSA in Java](https://github.com/manishjangid2005/DSA-Java) includes [single-pass stock profit](https://github.com/manishjangid2005/DSA-Java/blob/main/Array/basic75.java), [selection sort](https://github.com/manishjangid2005/DSA-Java/blob/main/Sorting/basic77.java), and [recursive search](https://github.com/manishjangid2005/DSA-Java/blob/main/Recursion/basic141.java).
 
+[LinkedIn](https://www.linkedin.com/in/manishjangid2005/) · [LeetCode](https://leetcode.com/u/manishjangid2005/) · [Email](mailto:2005manishjangid@gmail.com)
 
+<details>
+<summary>Browse my public repositories by topic</summary>
 
+<!-- repo-directory:start -->
+| Area | Repositories |
+| --- | --- |
+| Applications | [Box_Eye_Project](https://github.com/manishjangid2005/Box_Eye_Project) · [ML-Movie](https://github.com/manishjangid2005/ML-Movie) · [houseplant-care-app](https://github.com/manishjangid2005/houseplant-care-app) · [cargo-optimizer-pro](https://github.com/manishjangid2005/cargo-optimizer-pro) · [Distance-Tracker](https://github.com/manishjangid2005/Distance-Tracker) · [Self-Driving-Car](https://github.com/manishjangid2005/Self-Driving-Car) |
+| Java and algorithms | [DSA-Java](https://github.com/manishjangid2005/DSA-Java) · [Core-Java](https://github.com/manishjangid2005/Core-Java) · [Java-8](https://github.com/manishjangid2005/Java-8) · [Java-Project](https://github.com/manishjangid2005/Java-Project) · [ci-cd-practice](https://github.com/manishjangid2005/ci-cd-practice) · [Traumaacenter](https://github.com/manishjangid2005/Traumaacenter) |
+| Web development exercises | [Calculator](https://github.com/manishjangid2005/Calculator) · [Quiz-Game](https://github.com/manishjangid2005/Quiz-Game) · [Landing-Page](https://github.com/manishjangid2005/Landing-Page) · [Portfolio](https://github.com/manishjangid2005/Portfolio) |
+| Coursework and labs | [DSA_Notes](https://github.com/manishjangid2005/DSA_Notes) · [DSA-Lab](https://github.com/manishjangid2005/DSA-Lab) · [OOP_Notes](https://github.com/manishjangid2005/OOP_Notes) · [OOP-Lab](https://github.com/manishjangid2005/OOP-Lab) · [CLE_Notes](https://github.com/manishjangid2005/CLE_Notes) · [Python](https://github.com/manishjangid2005/Python) · [Python_Notes](https://github.com/manishjangid2005/Python_Notes) · [Python-College-Project](https://github.com/manishjangid2005/Python-College-Project) · [ai-legal-advisor](https://github.com/manishjangid2005/ai-legal-advisor) |
+| Profile and portfolio | [3d-portfolio-main](https://github.com/manishjangid2005/3d-portfolio-main) · [manishjangid2005](https://github.com/manishjangid2005/manishjangid2005) |
+| Project placeholders | [Job-Portal](https://github.com/manishjangid2005/Job-Portal) · [BookMyMovie](https://github.com/manishjangid2005/BookMyMovie) · [Portfolio-Website-main](https://github.com/manishjangid2005/Portfolio-Website-main) |
+<!-- repo-directory:end -->
 
-<hr style="border: none; height: 3px; background: #FF4500; margin: 20px 0;"/>
-
-<!-- Current Project, Learning Journey & Get in Touch Section -->
-<h2 align="center" style="color: #58a6ff; font-size: 2.5em;">🚀 Current Focus & Learning Journey</h2>
-
-<ul style="font-size: 1.5em; list-style-type: none; padding: 0; text-align: center; background: rgba(88, 166, 255, 0.1); border-radius: 10px; padding: 15px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);">
-  <li style="margin: 10px 0;">🔭 Currently working on <strong style="color: #58a6ff;">Spring Boot</strong></li>
-  <li style="margin: 10px 0;">🌱 Learning <strong style="color: #58a6ff;">Data Structures and Algorithms</strong></li>
-  <li style="margin: 10px 0;">📫 Get in touch: <strong><a href="mailto:2005manishjangid@gmail.com" style="color: #FF4500; text-decoration: none;">2005manishjangid@gmail.com</a></strong></li>
-</ul>
-
-<hr style="border: none; height: 3px; background: #58a6ff; margin: 20px 0;"/>
-
-<!-- Connect with Me Section -->
-<h2 align="center" style="color: #FF4500; font-size: 2.5em;">🌐 Connect with Me</h2>
-
-<p align="center" style="background: rgba(255, 69, 0, 0.1); border-radius: 20px; padding: 20px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);">
-  <a href="https://linkedin.com/in/manishjangid2005" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="50" height="50" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.leetcode.com/manishjangid2005" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" width="50" height="50" style="margin: 10px;"/>
-  </a>
-</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- GitHub Streak Section -->
-<h2 align="center" style="color: #FF4500;">🔥 GitHub Streak 🔥</h2>
-<p align="center">
-  <a href="https://github.com/manishjangid2005">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=manishjangid2005&theme=transparent&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" 
-         alt="GitHub Streak Stats for Manish Jangid"  
-         width="400" 
-         style="border-radius: 10px; border: 2px solid #FF4500; box-shadow: 0 4px 15px rgba(255, 69, 0, 0.3);" />
-  </a>
-</p>
-<p align="center" style="font-size: 1.1em; color: #FF4500;">
-  Streak updates automatically based on contributions made today! 🚀✨
-</p>
-<hr style="border-top: 2px solid #FF4500;" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- GitHub Stats and Top Languages Section -->
-<h2 align="center">🚀 GitHub Stats & 💻 Most Used Languages</h2>
-
-<table align="center">
-  <tr>
-    <!-- GitHub Stats -->
-    <td>
-      <a href="https://github.com/manishjangid2005">
-        <img src="https://github-readme-stats.vercel.app/api?username=manishjangid2005&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true&cache_bust=1" 
-             alt="Manish's GitHub Stats" 
-             width="400" 
-             style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);" />
-      </a>
-    </td>
-    <!-- Most Used Languages -->
-    <td>
-      <a href="https://github.com/manishjangid2005">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishjangid2005&layout=compact&theme=dark&hide_border=true&langs_count=10&card_width=400&cache_bust=1" 
-             alt="Top Languages" 
-             width="400" 
-             style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- Languages & Tools Section - Table Format -->
-<h2 align="center">💻 Technologies I Work With</h2>
-<table align="center">
-  <tr>
-    <td align="center" width="80">
-      <a href="https://www.java.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="60" height="60"/>
-      </a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="60" height="60"/>
-      </a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="60" height="60"/>
-      </a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS" width="60" height="60"/>
-      </a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML" width="60" height="60"/>
-      </a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://www.python.org" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="60" height="60"/>
-      </a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="60" height="60"/>
-      </a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="60" height="60"/>
-      </a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="60" height="60"/>
-      </a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="Spring Boot" width="60" height="60"/>
-      </a>
-    </td>
-    <td align="center" width="80">
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="60" height="60"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- Footer Section -->
-## 🙌 Thank You!
-
-<p align="center">
-  🌟 Thank you for visiting my profile! I’m glad you’re here. 🌟
-</p>
-
-<p align="center">
-  <a href="https://github.com/manishjangid2005?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/My%20Projects-✨-green?style=for-the-badge" alt="My Projects" />
-  </a>
-  <a href="https://www.linkedin.com/in/manishjangid2005/" target="_blank">
-    <img src="https://img.shields.io/badge/Connect%20with%20me-LinkedIn-blue?style=for-the-badge" alt="Connect with me" />
-  </a>
-  <a href="mailto:manishjangid2005@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email%20Me-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
-  </a>
-</p>
-
-<p align="center">
-  "Keep learning, keep growing 🚀"
-</p>
+</details>
