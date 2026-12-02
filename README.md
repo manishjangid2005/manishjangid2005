@@ -32,3 +32,7 @@ Box Eye explores a practical warehouse question: how many boxes have been loaded
 <!-- repo-directory:end -->
 
 </details>
+
+<!-- portfolio-check:start -->
+🟢 **Automated portfolio check** · 36 GitHub links verified · 2 Dec 2026 (IST)
+<!-- portfolio-check:end -->
