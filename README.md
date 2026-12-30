@@ -1,4 +1,4 @@
-# Manish Jangid
+u# Manish Jangid
 
 B.Tech Computer Science and Engineering, MRIIRS Faridabad · Class of 2027  
 Open to graduate software engineering roles in Java backend and full-stack development.
@@ -33,6 +33,3 @@ Box Eye explores a practical warehouse question: how many boxes have been loaded
 
 </details>
 
-<!-- portfolio-check:start -->
-🟢 **Automated portfolio check** · 36 GitHub links verified · 3 Dec 2026 (IST)
-<!-- portfolio-check:end -->
